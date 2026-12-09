@@ -1,0 +1,158 @@
+{
+ "demo": true,
+ "run": {
+  "created": "demo",
+  "models": [
+   "Model A",
+   "Model B",
+   "Model C",
+   "Model D",
+   "Model E",
+   "Model F"
+  ],
+  "judge": null,
+  "items": 600
+ },
+ "graded_records": 10800,
+ "ungraded_records": 0,
+ "models": [
+  {
+   "model": "Model A",
+   "overall": 75.5,
+   "ci95": [
+    72.4,
+    78.4
+   ],
+   "variants": {
+    "en": 91.2,
+    "l1": 63.5,
+    "mix": 71.8
+   },
+   "code_switch_penalty": 19.4,
+   "categories": {
+    "market_maths": 84,
+    "money_momo": 88,
+    "civic_rules": 79,
+    "local_knowledge": 72,
+    "understanding": 61,
+    "generation": 58
+   },
+   "graded": 1800
+  },
+  {
+   "model": "Model B",
+   "overall": 71.2,
+   "ci95": [
+    68.1,
+    74.1
+   ],
+   "variants": {
+    "en": 89.4,
+    "l1": 58.1,
+    "mix": 66.0
+   },
+   "code_switch_penalty": 23.4,
+   "categories": {
+    "market_maths": 80,
+    "money_momo": 85,
+    "civic_rules": 77,
+    "local_knowledge": 70,
+    "understanding": 55,
+    "generation": 52
+   },
+   "graded": 1800
+  },
+  {
+   "model": "Model C",
+   "overall": 65.3,
+   "ci95": [
+    62.2,
+    68.2
+   ],
+   "variants": {
+    "en": 86.0,
+    "l1": 49.7,
+    "mix": 60.3
+   },
+   "code_switch_penalty": 25.7,
+   "categories": {
+    "market_maths": 76,
+    "money_momo": 83,
+    "civic_rules": 74,
+    "local_knowledge": 61,
+    "understanding": 47,
+    "generation": 45
+   },
+   "graded": 1800
+  },
+  {
+   "model": "Model D",
+   "overall": 54.9,
+   "ci95": [
+    51.8,
+    57.8
+   ],
+   "variants": {
+    "en": 78.5,
+    "l1": 38.2,
+    "mix": 47.9
+   },
+   "code_switch_penalty": 30.6,
+   "categories": {
+    "market_maths": 66,
+    "money_momo": 74,
+    "civic_rules": 68,
+    "local_knowledge": 52,
+    "understanding": 36,
+    "generation": 33
+   },
+   "graded": 1800
+  },
+  {
+   "model": "Model E",
+   "overall": 47.9,
+   "ci95": [
+    44.8,
+    50.8
+   ],
+   "variants": {
+    "en": 72.1,
+    "l1": 30.4,
+    "mix": 41.2
+   },
+   "code_switch_penalty": 30.9,
+   "categories": {
+    "market_maths": 60,
+    "money_momo": 69,
+    "civic_rules": 61,
+    "local_knowledge": 44,
+    "understanding": 28,
+    "generation": 25
+   },
+   "graded": 1800
+  },
+  {
+   "model": "Model F",
+   "overall": 40.4,
+   "ci95": [
+    37.3,
+    43.3
+   ],
+   "variants": {
+    "en": 64.8,
+    "l1": 22.9,
+    "mix": 33.5
+   },
+   "code_switch_penalty": 31.3,
+   "categories": {
+    "market_maths": 52,
+    "money_momo": 61,
+    "civic_rules": 55,
+    "local_knowledge": 38,
+    "understanding": 21,
+    "generation": 18
+   },
+   "graded": 1800
+  }
+ ]
+}

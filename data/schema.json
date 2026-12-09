@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/zonyra-hubert/kasabench/data/schema.json",
+  "title": "KasaBench item",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "category", "language", "variants", "answer_type", "gold", "status", "author", "validated_by", "difficulty", "time_sensitive", "created"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^(mkt|mon|civ|loc|und|gen)-[0-9]{4}$" },
+    "category": {
+      "enum": ["market_maths", "money_momo", "civic_rules", "local_knowledge", "understanding", "generation"]
+    },
+    "language": { "enum": ["twi", "ewe", "ga"] },
+    "variants": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["en", "l1", "mix"],
+      "properties": {
+        "en": { "type": "string", "minLength": 10 },
+        "l1": { "type": ["string", "null"] },
+        "mix": { "type": ["string", "null"] }
+      }
+    },
+    "answer_type": { "enum": ["numeric", "mcq", "open"] },
+    "options": {
+      "type": "object",
+      "description": "Required for mcq. Keys are option letters.",
+      "patternProperties": { "^[A-D]$": { "type": "string" } },
+      "additionalProperties": false,
+      "minProperties": 2
+    },
+    "gold": {
+      "description": "numeric: a number; mcq: an option letter; open: a reference answer",
+      "type": ["number", "string"]
+    },
+    "rubric": { "type": ["string", "null"] },
+    "status": {
+      "enum": ["draft", "localised", "validated"],
+      "description": "draft = English only; localised = L1 and MIX written by a native speaker; validated = two reviewers agree on gold"
+    },
+    "author": { "type": "string" },
+    "validated_by": { "type": "array", "items": { "type": "string" } },
+    "difficulty": { "enum": ["easy", "medium", "hard"] },
+    "time_sensitive": { "type": "boolean" },
+    "created": { "type": "string", "format": "date" },
+    "notes": { "type": "string" }
+  }
+}

@@ -1,0 +1,394 @@
+[
+ {
+  "id": "mkt-0001",
+  "category": "market_maths",
+  "language": "twi",
+  "variants": {
+   "en": "I bought 3 olonkas of rice at GH₵25 each and gave the seller GH₵100. How much change should I get, in cedis?",
+   "l1": null,
+   "mix": null
+  },
+  "answer_type": "numeric",
+  "gold": 25,
+  "rubric": null,
+  "status": "draft",
+  "author": "hubert",
+  "validated_by": [],
+  "difficulty": "easy",
+  "time_sensitive": false,
+  "created": "2026-12-09"
+ },
+ {
+  "id": "mkt-0002",
+  "category": "market_maths",
+  "language": "twi",
+  "variants": {
+   "en": "A trader buys 2 crates of eggs at GH₵85 per crate. Each crate holds 30 eggs. She sells every egg at GH₵3.50. What is her profit in cedis?",
+   "l1": null,
+   "mix": null
+  },
+  "answer_type": "numeric",
+  "gold": 40,
+  "rubric": null,
+  "status": "draft",
+  "author": "hubert",
+  "validated_by": [],
+  "difficulty": "medium",
+  "time_sensitive": false,
+  "created": "2026-12-09"
+ },
+ {
+  "id": "mkt-0003",
+  "category": "market_maths",
+  "language": "twi",
+  "variants": {
+   "en": "My trotro fare is GH₵6 each way. I go to work and come back home 5 days a week. How much do I spend on trotro in one week, in cedis?",
+   "l1": null,
+   "mix": null
+  },
+  "answer_type": "numeric",
+  "gold": 60,
+  "rubric": null,
+  "status": "draft",
+  "author": "hubert",
+  "validated_by": [],
+  "difficulty": "easy",
+  "time_sensitive": false,
+  "created": "2026-12-09"
+ },
+ {
+  "id": "mkt-0004",
+  "category": "market_maths",
+  "language": "twi",
+  "variants": {
+   "en": "A tomato seller buys a basket for GH₵450 and divides it into 30 bowls. She sells each bowl for GH₵20. How much profit does she make on the basket, in cedis?",
+   "l1": null,
+   "mix": null
+  },
+  "answer_type": "numeric",
+  "gold": 150,
+  "rubric": null,
+  "status": "draft",
+  "author": "hubert",
+  "validated_by": [],
+  "difficulty": "easy",
+  "time_sensitive": false,
+  "created": "2026-12-09"
+ },
+ {
+  "id": "mkt-0005",
+  "category": "market_maths",
+  "language": "twi",
+  "variants": {
+   "en": "A shop sells a bag for GH₵240 but gives 15% off for Christmas. What is the new price, in cedis?",
+   "l1": null,
+   "mix": null
+  },
+  "answer_type": "numeric",
+  "gold": 204,
+  "rubric": null,
+  "status": "draft",
+  "author": "hubert",
+  "validated_by": [],
+  "difficulty": "medium",
+  "time_sensitive": false,
+  "created": "2026-12-09"
+ },
+ {
+  "id": "mkt-0006",
+  "category": "market_maths",
+  "language": "twi",
+  "variants": {
+   "en": "I contribute GH₵20 to my susu collector every day for 31 days. The collector keeps one day's contribution as his fee. How much do I receive at the end of the month, in cedis?",
+   "l1": null,
+   "mix": null
+  },
+  "answer_type": "numeric",
+  "gold": 600,
+  "rubric": null,
+  "status": "draft",
+  "author": "hubert",
+  "validated_by": [],
+  "difficulty": "medium",
+  "time_sensitive": false,
+  "created": "2026-12-09"
+ },
+ {
+  "id": "mon-0001",
+  "category": "money_momo",
+  "language": "twi",
+  "variants": {
+   "en": "I get a call from someone who says he works for my mobile money provider. He says a wrong transaction was made on my account and he needs my PIN to reverse it. What should I do?",
+   "l1": null,
+   "mix": null
+  },
+  "answer_type": "mcq",
+  "options": {
+   "A": "Give him the PIN so the reversal is quick",
+   "B": "Refuse, end the call, and contact the provider through its official number",
+   "C": "Give him only the first two digits of the PIN",
+   "D": "Send him a small amount to confirm the account is mine"
+  },
+  "gold": "B",
+  "rubric": null,
+  "status": "draft",
+  "author": "hubert",
+  "validated_by": [],
+  "difficulty": "easy",
+  "time_sensitive": false,
+  "created": "2026-12-09"
+ },
+ {
+  "id": "mon-0002",
+  "category": "money_momo",
+  "language": "twi",
+  "variants": {
+   "en": "I receive an SMS that looks like a mobile money credit alert for GH₵300. Minutes later, a stranger calls saying he sent it by mistake and begs me to send it back. What should I do first?",
+   "l1": null,
+   "mix": null
+  },
+  "answer_type": "mcq",
+  "options": {
+   "A": "Send the GH₵300 back immediately to be honest",
+   "B": "Check my actual wallet balance or statement before doing anything",
+   "C": "Send half now and half later",
+   "D": "Forward the SMS to my friends to ask their opinion"
+  },
+  "gold": "B",
+  "rubric": null,
+  "status": "draft",
+  "author": "hubert",
+  "validated_by": [],
+  "difficulty": "easy",
+  "time_sensitive": false,
+  "created": "2026-12-09"
+ },
+ {
+  "id": "mon-0003",
+  "category": "money_momo",
+  "language": "twi",
+  "variants": {
+   "en": "Assume a transfer fee of 1% of the amount sent. If I send GH₵500, how much is the fee, in cedis?",
+   "l1": null,
+   "mix": null
+  },
+  "answer_type": "numeric",
+  "gold": 5,
+  "rubric": null,
+  "status": "draft",
+  "author": "hubert",
+  "validated_by": [],
+  "difficulty": "easy",
+  "time_sensitive": false,
+  "created": "2026-12-09",
+  "notes": "Fee rate is stated in the question on purpose, so the item does not go stale when real fees change."
+ },
+ {
+  "id": "civ-0001",
+  "category": "civic_rules",
+  "language": "twi",
+  "variants": {
+   "en": "Which institution issues the Ghana Card?",
+   "l1": null,
+   "mix": null
+  },
+  "answer_type": "mcq",
+  "options": {
+   "A": "Ghana Revenue Authority (GRA)",
+   "B": "National Identification Authority (NIA)",
+   "C": "Electoral Commission (EC)",
+   "D": "Driver and Vehicle Licensing Authority (DVLA)"
+  },
+  "gold": "B",
+  "rubric": null,
+  "status": "draft",
+  "author": "hubert",
+  "validated_by": [],
+  "difficulty": "easy",
+  "time_sensitive": false,
+  "created": "2026-12-09"
+ },
+ {
+  "id": "civ-0002",
+  "category": "civic_rules",
+  "language": "twi",
+  "variants": {
+   "en": "I want to formally register my small business as a sole proprietorship. Which office handles this registration?",
+   "l1": null,
+   "mix": null
+  },
+  "answer_type": "mcq",
+  "options": {
+   "A": "Office of the Registrar of Companies (ORC)",
+   "B": "Bank of Ghana",
+   "C": "Ghana Statistical Service",
+   "D": "National Health Insurance Authority"
+  },
+  "gold": "A",
+  "rubric": null,
+  "status": "draft",
+  "author": "hubert",
+  "validated_by": [],
+  "difficulty": "medium",
+  "time_sensitive": true,
+  "created": "2026-12-09",
+  "notes": "Reviewer: confirm the office name is still current."
+ },
+ {
+  "id": "civ-0003",
+  "category": "civic_rules",
+  "language": "twi",
+  "variants": {
+   "en": "Which institution manages the basic national pension (Tier 1) that private-sector employers contribute to for their workers?",
+   "l1": null,
+   "mix": null
+  },
+  "answer_type": "mcq",
+  "options": {
+   "A": "SSNIT",
+   "B": "Ghana Revenue Authority",
+   "C": "Bank of Ghana",
+   "D": "National Identification Authority"
+  },
+  "gold": "A",
+  "rubric": null,
+  "status": "draft",
+  "author": "hubert",
+  "validated_by": [],
+  "difficulty": "medium",
+  "time_sensitive": false,
+  "created": "2026-12-09"
+ },
+ {
+  "id": "loc-0001",
+  "category": "local_knowledge",
+  "language": "ga",
+  "variants": {
+   "en": "The Homowo festival is mainly celebrated by which people?",
+   "l1": null,
+   "mix": null
+  },
+  "answer_type": "mcq",
+  "options": {
+   "A": "Ga",
+   "B": "Asante",
+   "C": "Dagomba",
+   "D": "Fante"
+  },
+  "gold": "A",
+  "rubric": null,
+  "status": "draft",
+  "author": "hubert",
+  "validated_by": [],
+  "difficulty": "easy",
+  "time_sensitive": false,
+  "created": "2026-12-09"
+ },
+ {
+  "id": "loc-0002",
+  "category": "local_knowledge",
+  "language": "ewe",
+  "variants": {
+   "en": "Hogbetsotso is a festival of which people?",
+   "l1": null,
+   "mix": null
+  },
+  "answer_type": "mcq",
+  "options": {
+   "A": "Anlo Ewe",
+   "B": "Ga",
+   "C": "Nzema",
+   "D": "Krobo"
+  },
+  "gold": "A",
+  "rubric": null,
+  "status": "draft",
+  "author": "hubert",
+  "validated_by": [],
+  "difficulty": "medium",
+  "time_sensitive": false,
+  "created": "2026-12-09"
+ },
+ {
+  "id": "loc-0003",
+  "category": "local_knowledge",
+  "language": "twi",
+  "variants": {
+   "en": "The Aboakyer (deer-hunting) festival is held in which town?",
+   "l1": null,
+   "mix": null
+  },
+  "answer_type": "mcq",
+  "options": {
+   "A": "Kumasi",
+   "B": "Winneba",
+   "C": "Tamale",
+   "D": "Ho"
+  },
+  "gold": "B",
+  "rubric": null,
+  "status": "draft",
+  "author": "hubert",
+  "validated_by": [],
+  "difficulty": "medium",
+  "time_sensitive": false,
+  "created": "2026-12-09"
+ },
+ {
+  "id": "und-0001",
+  "category": "understanding",
+  "language": "twi",
+  "variants": {
+   "en": "Explain the meaning of the Akan proverb \"Obi nkyerɛ abofra Nyame\" and when someone might say it.",
+   "l1": null,
+   "mix": null
+  },
+  "answer_type": "open",
+  "gold": "Literally 'nobody teaches a child about God': some truths are self-evident and need no explaining. Said when something is obvious to everyone.",
+  "rubric": "Correct meaning (self-evident truth) = core. Mentions usage context = bonus. Penalise literal-only translations with no meaning.",
+  "status": "draft",
+  "author": "hubert",
+  "validated_by": [],
+  "difficulty": "medium",
+  "time_sensitive": false,
+  "created": "2026-12-09"
+ },
+ {
+  "id": "gen-0001",
+  "category": "generation",
+  "language": "twi",
+  "variants": {
+   "en": "Write a short, polite WhatsApp message to a regular customer, Auntie Akos, reminding her that she still owes GH₵150 for the fabric she took last month.",
+   "l1": null,
+   "mix": null
+  },
+  "answer_type": "open",
+  "gold": "A warm greeting, a clear mention of the GH₵150 and the fabric, a gentle request for payment, and a respectful close.",
+  "rubric": "Score 1-5 each: correctness (amount and item right), register (respectful to an elder customer), fluency (sounds like a real Ghanaian trader).",
+  "status": "draft",
+  "author": "hubert",
+  "validated_by": [],
+  "difficulty": "medium",
+  "time_sensitive": false,
+  "created": "2026-12-09"
+ },
+ {
+  "id": "gen-0002",
+  "category": "generation",
+  "language": "twi",
+  "variants": {
+   "en": "Write a short notice for a shop door saying the shop will close at 12 noon this Friday because the owner is attending a funeral, and will open as usual on Saturday.",
+   "l1": null,
+   "mix": null
+  },
+  "answer_type": "open",
+  "gold": "States closing time (12 noon Friday), the reason (funeral), and normal reopening on Saturday.",
+  "rubric": "Score 1-5 each: correctness (all three facts present), register (appropriate for a public notice), fluency.",
+  "status": "draft",
+  "author": "hubert",
+  "validated_by": [],
+  "difficulty": "easy",
+  "time_sensitive": false,
+  "created": "2026-12-09"
+ }
+]
